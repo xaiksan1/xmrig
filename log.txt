@@ -1,0 +1,21 @@
+ * ABOUT        XMRig/6.25.0 gcc/13.2.1 (built for Linux x86-64, 64 bit)
+ * LIBS         libuv/1.51.0 OpenSSL/3.0.16 hwloc/2.12.1
+ * HUGE PAGES   supported
+ * 1GB PAGES    disabled
+ * CPU          AMD FX(tm)-8350 Eight-Core Processor (8) 64-bit AES VM
+                L2:8.0 MB L3:64.0 MB 8C/8T NUMA:1
+ * MEMORY       11.2/14.0 GB (80%)
+ * DONATE       1%
+ * ASSEMBLY     auto:bulldozer
+ * POOL #1      stratum+ssl://rx.unmineable.com:443 algo rx/0
+ * COMMANDS     hashrate, pause, resume, results, connection
+[2026-02-16 06:49:28.800]  net      stratum+ssl://rx.unmineable.com:443 error: "Your address seems to be invalid or you are using an unsupported network.", code: -1
+[2026-02-16 06:49:28.801]  net      stratum+ssl://rx.unmineable.com:443 read error: "end of file"
+[2026-02-16 06:49:43.407]  net      stratum+ssl://rx.unmineable.com:443 error: "Your address seems to be invalid or you are using an unsupported network.", code: -1
+[2026-02-16 06:49:43.407]  net      stratum+ssl://rx.unmineable.com:443 read error: "end of file"
+[2026-02-16 06:49:58.081]  net      stratum+ssl://rx.unmineable.com:443 error: "Your address seems to be invalid or you are using an unsupported network.", code: -1
+[2026-02-16 06:49:58.082]  net      stratum+ssl://rx.unmineable.com:443 read error: "end of file"
+[2026-02-16 06:50:13.163]  net      stratum+ssl://rx.unmineable.com:443 error: "Your address seems to be invalid or you are using an unsupported network.", code: -1
+[2026-02-16 06:50:13.164]  net      stratum+ssl://rx.unmineable.com:443 read error: "end of file"
+[2026-02-16 06:50:28.125]  net      stratum+ssl://rx.unmineable.com:443 error: "Your address seems to be invalid or you are using an unsupported network.", code: -1
+[2026-02-16 06:50:28.126]  net      stratum+ssl://rx.unmineable.com:443 read error: "end of file"
